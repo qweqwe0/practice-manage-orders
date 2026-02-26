@@ -1,0 +1,184 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "clientName": "Анна Смирнова",
+      "status": "Завершен",
+      "total": 12990,
+      "items": 3,
+      "createdAt": "2026-01-05",
+      "email": "anna@mail.com"
+    },
+    {
+      "id": 2,
+      "clientName": "Илья Котов",
+      "status": "В работе",
+      "total": 5990,
+      "items": 1,
+      "createdAt": "2026-01-18",
+      "email": "ilya@mail.com"
+    },
+    {
+      "id": 3,
+      "clientName": "Марта Петрова",
+      "status": "Завершен",
+      "total": 22000,
+      "items": 5,
+      "createdAt": "2026-02-03",
+      "email": "marta@mail.com"
+    },
+    {
+      "id": 4,
+      "clientName": "Данил Орлов",
+      "status": "Новый",
+      "total": 3150,
+      "items": 1,
+      "createdAt": "2026-02-11",
+      "email": "danil@mail.com"
+    },
+    {
+      "id": 5,
+      "clientName": "София Никитина",
+      "status": "Завершен",
+      "total": 8450,
+      "items": 2,
+      "createdAt": "2026-03-02",
+      "email": "sofia@mail.com"
+    },
+    {
+      "id": 6,
+      "clientName": "Кирилл Волков",
+      "status": "В работе",
+      "total": 14100,
+      "items": 4,
+      "createdAt": "2026-03-19",
+      "email": "kirill@mail.com"
+    },
+    {
+      "id": 7,
+      "clientName": "Екатерина Левина",
+      "status": "Завершен",
+      "total": 17500,
+      "items": 3,
+      "createdAt": "2026-04-06",
+      "email": "kate@mail.com"
+    },
+    {
+      "id": 8,
+      "clientName": "Артём Савельев",
+      "status": "Новый",
+      "total": 4990,
+      "items": 1,
+      "createdAt": "2026-04-22",
+      "email": "artem@mail.com"
+    },
+    {
+      "id": 9,
+      "clientName": "Ольга Фомина",
+      "status": "Завершен",
+      "total": 26990,
+      "items": 6,
+      "createdAt": "2026-05-04",
+      "email": "olga@mail.com"
+    },
+    {
+      "id": 10,
+      "clientName": "Никита Громов",
+      "status": "В работе",
+      "total": 7200,
+      "items": 2,
+      "createdAt": "2026-05-28",
+      "email": "nikita@mail.com"
+    },
+    {
+      "id": 11,
+      "clientName": "Алина Романова",
+      "status": "В работе",
+      "total": 15300,
+      "items": 3,
+      "createdAt": "2026-06-09",
+      "email": "alina@mail.com"
+    },
+    {
+      "id": 12,
+      "clientName": "Павел Сергеев",
+      "status": "Новый",
+      "total": 6100,
+      "items": 2,
+      "createdAt": "2026-06-25",
+      "email": "pavel@mail.com"
+    },
+    {
+      "id": 13,
+      "clientName": "Мария Чернова",
+      "status": "Завершен",
+      "total": 9800,
+      "items": 2,
+      "createdAt": "2026-07-07",
+      "email": "maria@mail.com"
+    },
+    {
+      "id": 14,
+      "clientName": "Виктор Ильин",
+      "status": "Завершен",
+      "total": 18400,
+      "items": 4,
+      "createdAt": "2026-07-21",
+      "email": "viktor@mail.com"
+    },
+    {
+      "id": 15,
+      "clientName": "Евгения Крылова",
+      "status": "Завершен",
+      "total": 21200,
+      "items": 5,
+      "createdAt": "2026-08-05",
+      "email": "evgenia@mail.com"
+    },
+    {
+      "id": 16,
+      "clientName": "Роман Белов",
+      "status": "Новый",
+      "total": 4300,
+      "items": 1,
+      "createdAt": "2026-08-23",
+      "email": "roman@mail.com"
+    },
+    {
+      "id": 17,
+      "clientName": "Полина Зайцева",
+      "status": "Завершен",
+      "total": 30500,
+      "items": 7,
+      "createdAt": "2026-09-12",
+      "email": "polina@mail.com"
+    },
+    {
+      "id": 18,
+      "clientName": "Глеб Соколов",
+      "status": "В работе",
+      "total": 8900,
+      "items": 2,
+      "createdAt": "2026-09-27",
+      "email": "gleb@mail.com"
+    },
+    {
+      "id": 19,
+      "clientName": "Дарья Морозова",
+      "status": "Завершен",
+      "total": 16750,
+      "items": 3,
+      "createdAt": "2026-10-10",
+      "email": "daria@mail.com"
+    },
+    {
+      "id": 20,
+      "clientName": "Иван Кузнецов",
+      "status": "Новый",
+      "total": 5200,
+      "items": 1,
+      "createdAt": "2026-12-03",
+      "email": "ivan@mail.com"
+    }
+  ]
+}
